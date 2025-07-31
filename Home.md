@@ -119,7 +119,7 @@ event.recipes.hostile_neural_industrialization.large_loot_fabricator(1, 100)
 
 ## Mono Loot Fabricator's particularity
 
-This specific machine is a little quirky due to the fact that all recipes use a process condition to specify that a loot must be selected beforehand:
+This specific machine is a little quirky due to the fact that all recipes use a process condition to specify that a loot must be selected beforehand (requires MI v2.3.11 and above):
 
 ```js
 event.recipes.hostile_neural_industrialization.mono_loot_fabricator(128, 100)
